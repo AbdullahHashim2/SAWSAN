@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لسوسن 🖤</title>
+<meta name="claude:search" content="صفحة مفاجأة رومانسية لسوسن باللون الأسود. فيها قصة التعارف وعداد للوقت من يوم التعارف وكروت تنقلب ورسالة أخيرة.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--card:#111113;--line:#2a2a2e;--txt:#f2eee9;--mut:#9a958f;--rose:#e8b4bc;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:300 18px/1.9 Tajawal,sans-serif;overflow-x:hidden}
+h1,h2,.big{font-family:'Aref Ruqaa',serif;font-weight:700;line-height:1.5}
+section{max-width:620px;margin:auto;padding:72px 22px;text-align:center}
+h2{font-size:32px;color:var(--rose);margin-bottom:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#open{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px}
+#open h1{font-size:clamp(52px,17vw,96px);direction:ltr}
+.heart{font-size:54px;animation:beat 1.4s infinite}
+@keyframes beat{15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.12)}60%{transform:scale(1)}}
+button{font:500 18px Tajawal,sans-serif;background:transparent;color:var(--txt);border:1px solid var(--rose);border-radius:40px;padding:12px 34px;cursor:pointer}
+button:hover,button:focus-visible{background:var(--rose);color:#000}
+#story{display:none}
+#open{padding-top:40px;padding-bottom:40px}
+#open h1{font-size:clamp(48px,14vw,80px);line-height:1.2}
+.pair{display:flex;justify-content:center;align-items:center;width:min(100%,460px);direction:rtl}
+.ph{width:50%;background:#f2eee9;color:#111;padding:8px 8px 2px;border-radius:8px;box-shadow:0 0 34px #e8b4bc40}
+.ph img{display:block;width:100%;aspect-ratio:60/76;object-fit:cover;border-radius:4px}
+.a{rotate:6deg;animation:inR 1.2s ease-out both,float 5s 1.2s ease-in-out infinite}
+.b{rotate:-6deg;animation:inL 1.2s ease-out both,float 5s 2.4s ease-in-out infinite}
+.pair .heart{margin:0 -20px;z-index:2;font-size:46px;filter:drop-shadow(0 0 8px #e8b4bc)}
+@keyframes inR{from{opacity:0;translate:120px 0}}
+@keyframes inL{from{opacity:0;translate:-120px 0}}
+@keyframes float{50%{translate:0 -10px}}
+#open h1,#open p,#open button{animation:up 1s .8s both}
+@keyframes up{from{opacity:0;translate:0 24px}}
+.fall{position:fixed;top:-30px;pointer-events:none;z-index:4;animation:fall linear forwards}
+@keyframes fall{to{translate:30px 110vh;rotate:220deg;opacity:0}}
+.rv{opacity:0;translate:0 40px;transition:opacity .9s,translate .9s}
+.rv.on{opacity:1;translate:0}
+.song{display:inline-block;color:var(--txt);text-decoration:none;border:1px solid var(--rose);border-radius:40px;padding:12px 34px}
+</style>
+<section id="open">
+  <div class="pair">
+    <figure class="ph a"><img src="sawsan.jpg" alt="سوسن"><figcaption>إنتي</figcaption></figure>
+    <div class="heart">🖤</div>
+    <figure class="ph b"><img src="me.jpg" alt="أنا"><figcaption>وأنا</figcaption></figure>
+  </div>
+  <h1>Sawsan</h1>
+  <p>عندي ليكي مفاجأة صغيرة.. من غير أي مناسبة</p>
+  <button id="go">افتحيها</button>
+</section>
+
+<button id="music" hidden aria-pressed="false" style="position:fixed;bottom:14px;left:14px;z-index:5;background:#111113;color:#f2eee9;font-size:15px;padding:6px 18px">🎵 وقّفي</button>
+<main id="story">
+<section>
+  <h2>حكايتنا</h2>
+  <p>صدفة على سناب.. ما كنتش مخطط لأي حاجة.<br>وفجأة اتعلقنا ببعض، وبقينا قريبين أوي في وقت صغير جداً.<br>ومن ساعتها وأنا ممتن للصدفة دي.</p>
+</section>
+
+<style>
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 2px}
+.count b{display:block;font-size:30px;font-weight:500;color:var(--rose)}
+.count span{font-size:14px;color:var(--mut)}
+</style>
+<section>
+  <h2>من يوم ما عرفتك</h2>
+  <p>22 / 12 / 2026</p>
+  <div class="count">
+    <div><b id="d">0</b><span>يوم</span></div>
+    <div><b id="h">0</b><span>ساعة</span></div>
+    <div><b id="m">0</b><span>دقيقة</span></div>
+    <div><b id="s">0</b><span>ثانية</span></div>
+  </div>
+  <p style="margin-top:18px">والعداد لسه في أوله..</p>
+</section>
+
+<style>
+.flip{display:block;width:100%;margin-bottom:14px;perspective:900px;border:0;padding:0;border-radius:18px;color:var(--txt)}
+.flip:hover,.flip:focus-visible{background:transparent;color:var(--txt)}
+.in{display:grid;transition:transform .7s;transform-style:preserve-3d}
+.face{grid-area:1/1;min-height:130px;display:flex;align-items:center;justify-content:center;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg);border-color:var(--rose)}
+.flip[aria-pressed=true] .in{transform:rotateY(180deg)}
+</style>
+<section>
+  <h2>حاجات بحبها فيكي</h2>
+  <p style="color:var(--mut);margin-bottom:18px">دوسي على كل كارت</p>
+  <button class="flip" aria-pressed="false"><span class="in"><span class="face big">حنيتك</span><span class="face back">حنيتك بتخلي أي يوم تقيل يبقى خفيف.</span></span></button>
+  <button class="flip" aria-pressed="false"><span class="in"><span class="face big">قربك ليا</span><span class="face back">قربك مني بيطمني، حتى والمسافة بينا شاشة.</span></span></button>
+  <button class="flip" aria-pressed="false"><span class="in"><span class="face big">ملامحك</span><span class="face back">ملامحك من الحاجات اللي ما بزهقش أفكر فيها.</span></span></button>
+</section>
+
+<section>
+  <h2>أغنيتنا 🎶</h2>
+  <p style="margin-bottom:18px">دوسي واسمعيها وإنتي بتكملي</p>
+  <a class="song" id="song" href="https://youtu.be/SKfi0V8NRhQ" target="_blank" rel="noopener">▶ شغّلي الأغنية</a>
+</section>
+
+<section>
+  <h2>وآخر حاجة..</h2>
+  <p>سوسن،<br>يمكن لسه بدري على الكلام الكبير،<br>بس مش بدري إني أقولك إن وجودك فرق معايا.<br>عملت لك المكان ده عشان تعرفي إنك على بالي.</p>
+  <p class="big" style="font-size:30px;margin-top:28px">مبسوط إني عرفتك 🖤</p>
+</section>
+</main>
+
+<script>
+const story=document.getElementById('story');
+document.getElementById('go').onclick=()=>{story.style.display='block';story.scrollIntoView({behavior:'smooth'})};
+document.querySelectorAll('.flip').forEach(c=>c.onclick=()=>c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true'));
+const start=new Date('2026-12-22T00:00:00+03:00');
+function tick(){
+  const t=Math.max(0,Math.floor((Date.now()-start)/1000));
+  const v={d:Math.floor(t/86400),h:Math.floor(t/3600)%24,m:Math.floor(t/60)%60,s:t%60};
+  for(const k in v)document.getElementById(k).textContent=v[k];
+}
+tick();setInterval(tick,1000);
+
+// لحن أصلي هادي يتولد داخل الصفحة
+const mb=document.getElementById('music');
+let ac,timer,next=0,step=0,playing=false;
+const chords=[[220,261.63,329.63,523.25],[174.61,261.63,349.23,440],[261.63,329.63,392,659.25],[196,293.66,392,493.88]];
+function note(f,t,len,vol){
+  const o=ac.createOscillator(),g=ac.createGain();
+  o.type='triangle';o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+len);
+  o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len);
+}
+function schedule(){
+  while(next<ac.currentTime+1){
+    const c=chords[Math.floor(step/8)%4],i=step%8;
+    note(c[[0,1,2,3,2,3,2,1][i]],next,1.8,.09);
+    if(i===0)note(c[0]/2,next,3.4,.08);
+    next+=.42;step++;
+  }
+}
+function play(){
+  try{ac=ac||new AudioContext();ac.resume();}catch(e){mb.hidden=true;return}
+  next=ac.currentTime+.1;playing=true;schedule();timer=setInterval(schedule,250);mb.textContent='🎵 وقّفي';
+}
+function stop(){playing=false;clearInterval(timer);ac.suspend();mb.textContent='🎵 شغّلي'}
+mb.onclick=()=>playing?stop():play();
+document.getElementById('go').addEventListener('click',()=>{mb.hidden=false;if(!playing)play()});
+
+document.getElementById('song').addEventListener('click',()=>{if(playing)stop()});
+// قلوب بتنزل
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  setInterval(()=>{
+    if(document.hidden)return;
+    const e=document.createElement('span');
+    e.className='fall';e.textContent=['🖤','🤍','✨'][Math.random()*3|0];
+    e.style.left=Math.random()*95+'vw';e.style.fontSize=12+Math.random()*14+'px';
+    e.style.animationDuration=6+Math.random()*5+'s';
+    e.onanimationend=()=>e.remove();document.body.appendChild(e);
+  },600);
+}
+// ظهور الأقسام مع النزول
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.15});
+  document.querySelectorAll('#story section').forEach(x=>{x.classList.add('rv');io.observe(x)});
+}
+</script>
+</body>
+</html>
